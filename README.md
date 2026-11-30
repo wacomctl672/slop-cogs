@@ -13,6 +13,10 @@ A cog to automatically or manually kick inactive users (lurkers) from your serve
 
 Please refer to the [LurkerKick README](./lurkerkick/README.md) for full installation and configuration instructions.
 
+### [fubuki](./fub)
+grabs a random fubuki post (surprising!!!) via danbooru api
+usage is just [p]fub/fubuki
+  
 ## Installation
 
 To install these cogs on your Red-DiscordBot instance, you can use the built-in downloader cog to add this repository as a source.
@@ -27,7 +31,7 @@ To install these cogs on your Red-DiscordBot instance, you can use the built-in 
    ```
 3. Install a specific cog:
    ```
-   [p]cog install slop-cogs lurkerkick
+   [p]cog install slop-cogs lurkerkick 
    ```
 4. Load the cog:
    ```
