@@ -23,7 +23,7 @@ To install these cogs on your Red-DiscordBot instance, you can use the built-in 
    ```
 2. Add the repo:
    ```
-   [p]repo add slop-cogs https://github.com/FinnMeier/slop-cogs
+   [p]repo add slop-cogs https://github.com/wacomctl672/slop-cogs
    ```
 3. Install a specific cog:
    ```
