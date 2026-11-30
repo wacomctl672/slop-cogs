@@ -1,0 +1,11 @@
+{
+    "author": ["wacomctl672"],
+    "name": "fub",
+    "short": "fubuki",
+    "description": "fubuki",
+    "install_msg": "fubuki",
+    "min_bot_version": "3.5.0",
+    "tags": ["fubuki"],
+    "requirements": [],
+    "end_user_data_statement": "fubuki"
+}
